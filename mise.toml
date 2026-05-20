@@ -1,0 +1,16 @@
+[tools]
+# python = "3.12"
+# node = "22"
+# go = "1.23"
+# ruby = "3.3"
+
+# [env]
+# _.python.venv = { path = ".venv", create = true }
+
+# [tasks.install]
+# run = ""
+# description = "Install project dependencies"
+
+# [tasks.dev]
+# run = ""
+# description = "Start development server"
